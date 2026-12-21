@@ -1,6 +1,6 @@
 ---
 title: Fitness
-description: I work in env that make my body degrade, I need to fix it
+description: I work in env that degrades my body. I need to fix it
 date: 2025-03-20
 tags:
   - project
@@ -12,4 +12,3 @@ status: in-progress
 
 - [ ] Go to the Gym
 - [ ] Eat good
-- [ ] Run the marathon [scheduled:: 2025-12-06]

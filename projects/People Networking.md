@@ -10,5 +10,5 @@ status: todo
 
 ## Action Items
 
-- [ ] Add ppl you know to some storage such that you can lookup the info about them (birthdays, interests, projects)
+- [ ] Add ppl to some storage such that I can lookup information about them (birthdays, interests, projects)
 - [ ] Go to a conference
