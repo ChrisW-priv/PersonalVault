@@ -10,4 +10,4 @@ status: todo
 
 ## Action Items
 
-- [ ] Follow the k8s tutorial from the book [scheduled:: 2025-11-22]
+- [ ] Deploy a Cluster the hard way

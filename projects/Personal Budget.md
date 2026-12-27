@@ -10,4 +10,4 @@ status: in-progress
 
 ## Action Items
 
-- [ ] Make a budget app that I can deploy to the internet and access from anywhere
+- [x] Make a budget app that I can deploy to the internet and access from anywhere

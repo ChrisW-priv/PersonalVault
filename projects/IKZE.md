@@ -10,9 +10,9 @@ status: todo
 
 ## Action Items
 
-- [ ] Calculate if I CAN commit extra 10k on this this year
+- [x] Calculate if I CAN commit extra 10k on this this year
 - [ ] Choose the appropriate ETF
 - [x] Open an account
-- [ ] Make a wire transfer
-- [ ] Buy chosen ETF
+- [x] Make a wire transfer [scheduled:: 2026-12-28]
+- [ ] Buy chosen ETF [scheduled:: 2026-12-28]
 

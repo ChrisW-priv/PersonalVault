@@ -11,4 +11,5 @@ status: todo
 ## Action Items
 
 - [x] Choose the mortgage option
-- [ ] Reevaluate if the mortgage I chose is still appropriate
+- [ ] Reevaluate if the mortgage I chose is still appropriate [scheduled:: 2026-12-27]
+
