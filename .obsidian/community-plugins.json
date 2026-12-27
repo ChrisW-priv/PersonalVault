@@ -2,5 +2,6 @@
   "templater-obsidian",
   "obsidian-linter",
   "dataview",
-  "obsidian-advanced-slides"
+  "obsidian-advanced-slides",
+  "obsidian-git"
 ]
