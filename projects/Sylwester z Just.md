@@ -10,4 +10,4 @@ status: todo
 
 ## Action Items
 
-- [ ] make a 
+- [ ] make a rough plan on what we wanna do [scheduled:: 2026-12-29]
