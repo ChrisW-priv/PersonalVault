@@ -20,4 +20,5 @@ status: in-progress
 - [ ] Optimise the page loads
 - [ ] Add invite links
 - [ ] Add an about page listing the features
+- [ ] Add status monitoring
 
