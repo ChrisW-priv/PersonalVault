@@ -18,3 +18,6 @@ status: in-progress
 - [ ] Have "planned vs actual" view
 - [ ] Have "inspect past cashflows" view
 - [ ] Optimise the page loads
+- [ ] Add invite links
+- [ ] Add an about page listing the features
+
