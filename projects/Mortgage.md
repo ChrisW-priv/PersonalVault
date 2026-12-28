@@ -11,5 +11,5 @@ status: todo
 ## Action Items
 
 - [x] Choose the mortgage option
-- [ ] Reevaluate if the mortgage I chose is still appropriate [scheduled:: 2026-12-27]
+- [ ] Call Andrzej to start the mortgage reevaluation [scheduled:: 2026-12-28 16:45]
 
