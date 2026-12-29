@@ -10,7 +10,7 @@ status: in-progress
 
 ## Action Items
 
-- [ ] Add option to model Asset and Liabilities impact on the cashflow and their internal change in value
+- [x] Add option to model Asset and Liabilities impact on the cashflow and their internal change in value
 - [ ] Allow to create a shared home budget
     - Idea: allow someone to spin up some "shared budget" and send invite link to one
 - [x] Migrate the backend to keep user data in an actual DB
