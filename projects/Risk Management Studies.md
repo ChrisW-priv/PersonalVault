@@ -7,7 +7,7 @@ tags:
 important: true
 status: todo
 ---
-
+See: https://www.bondsexam.com/
 ## Action Items
 
 - [x] enter the exams into a calendar [scheduled:: 2026-12-27]
